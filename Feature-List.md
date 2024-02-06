@@ -11,5 +11,5 @@ Below is a table showing which of the mod's features are supported in which Mine
 | :--- | :---: | :---: |
 | Lodestone Compass Supported | ✅ | ✅ |
 | Regular Compass Supported | ✅ | ✅ |
-| Recovery Compass Supported | ❌ | ❌ |
+| Recovery Compass Supported | ❌ | ✅  |
 | Icon Disabled if in Wrong Dimension | ✅ | ✅ |
